@@ -80,6 +80,7 @@ h3{
  width: 50%;
  padding: 10px;
  box-sizing: border-box;
+ text-align: right;
 }
 .rij::after {
  content: "";
@@ -88,10 +89,8 @@ h3{
 }
 #poster{
     width: 50%;
-    text-align: right;
 }
 figcaption{
     margin-top: 10px;
     font-style: italic;
-    text-align: right;
 }
