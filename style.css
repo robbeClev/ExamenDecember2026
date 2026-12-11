@@ -28,4 +28,9 @@ body {
 h1 {
  color: #2d15c5;
  margin-top: 0;
+ text-align: center;
+}
+#inleiding {
+ color: #ffffff;
+ margin-top: 20px
 }
