@@ -21,8 +21,6 @@ body {
 }
 #background {
  background-image: url('banner.jpg');
- padding: 20px;
  height: 300px;
- width: 100%;
  background-repeat: no-repeat
 }
