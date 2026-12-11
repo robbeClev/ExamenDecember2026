@@ -52,13 +52,13 @@ h1 {
 #content {
     margin: 0 auto;
     width: 80%;
-    border: 1px solid rgb(53, 53, 53);
+    border: 1px solid rgb(151, 151, 151);
     background-color: #ffffff;
     text-align: left;
     padding: 30px;
 }
 #omring {
-    background-color: #dbdbdb;
+    background-color: #ebebeb;
     padding: 30px 10px;
 }
 #boven
@@ -106,7 +106,7 @@ h2{
  border-collapse: collapse;
 }
 .tabel th, .tabel td {
- border: 1px solid rgb(233, 233, 233);
+ border: 1px solid lightgray;
  padding: 10px;
 }
 .tabel th {
