@@ -89,7 +89,7 @@ h3{
 }
 #poster{
     width: 50%;
-}
+} 
 figcaption{
     margin-top: 10px;
     font-style: italic;
@@ -116,4 +116,3 @@ h2{
  background-color: #ddd;
 }
 .rechts { text-align: right; }
-.midden { text-align: center; }
