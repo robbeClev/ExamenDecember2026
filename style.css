@@ -39,6 +39,7 @@ h1 {
  font-style: italic;
 }
 #content {
+    margin: 0 auto;
     width: 80%;
     border: 1px solid rgb(43, 43, 43);
     background-color: #ffffff;
