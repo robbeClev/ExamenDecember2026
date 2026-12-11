@@ -41,7 +41,7 @@ h1 {
 #content {
     margin: 0 auto;
     width: 80%;
-    border: 1px solid rgb(219, 226, 255);
+    border: 1px solid rgb(53, 53, 53);
     background-color: #ffffff;
     text-align: left;
     padding: 30px;
@@ -55,4 +55,7 @@ h1 {
     background-color: #ffd61f;
     font-weight: bold;
     padding: 10px;
+}
+h3{
+    color: #5136ff;
 }
