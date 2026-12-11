@@ -25,3 +25,7 @@ body {
  background-repeat: no-repeat;
  background-position: top center;
 }
+h1 {
+ color: #2d15c5;
+ margin-top: 0;
+}
