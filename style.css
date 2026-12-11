@@ -34,5 +34,10 @@ h1 {
  color: #ffffff;
  margin-top: 20px;
  text-align: left;
- margin-left: éàpx;
+ margin-left: 20px;
+ font-style: italic;
+}
+#content {
+    width: 80%;
+    margin: 0 auto;
 }
