@@ -36,10 +36,11 @@ body {
  background-position: top center;
 }
 h1 {
- color: #1900b8;
+ background-color: #034694;
  margin-top: 0;
  text-align: center;
  padding-top: 50px;
+ font-family: serif;
 }
 #inleiding {
  color: #ffffff;
@@ -67,7 +68,7 @@ h1 {
     padding: 10px;
 }
 h3{
-    color: hsl(227, 100%, 57%);
+    background-color: #034694;
 }
 .kolom-links {
  float: left;
