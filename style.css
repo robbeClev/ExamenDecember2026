@@ -67,7 +67,7 @@ h1 {
     padding: 10px;
 }
 h3{
-    color: #5136ff;
+    color: hsl(227, 100%, 57%);
 }
 .kolom-links {
  float: left;
