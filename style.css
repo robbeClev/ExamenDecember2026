@@ -20,8 +20,9 @@ body {
  margin: 0 auto;
 }
 #background {
- background-image: url('poster_hoofdfilm.jpg');
+ background-image: url('banner.jpg');
  padding: 20px;
- height: 100vh;
+ height: 300px;
  width: 100%;
+ background-repeat: no-repeat
 }
