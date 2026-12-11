@@ -13,3 +13,8 @@
  background-color: #F7DA5C;
  color: black;
 }
+body {
+ font-family: Arial, sans-serif;
+ width: 80%;
+ text-align: center;
+}
