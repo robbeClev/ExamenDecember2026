@@ -44,6 +44,7 @@ h1 {
     border: 1px solid rgb(43, 43, 43);
     background-color: #ffffff;
     text-align: left;
+    padding: 30px;
 }
 #omring {
     background-color: #bcbcbc;
@@ -53,5 +54,4 @@ h1 {
 {
     background-color: #ffd61f;
     font-style: bold;
-    margin: 0 20px;
 }
