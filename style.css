@@ -86,3 +86,7 @@ h3{
  display: block;
  clear: both;
 }
+#poster{
+    height: 100px;
+    width: auto;
+}
