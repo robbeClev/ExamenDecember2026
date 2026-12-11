@@ -69,3 +69,20 @@ h1 {
 h3{
     color: #5136ff;
 }
+.kolom-links {
+ float: left;
+ width: 50%;
+ padding: 10px;
+ box-sizing: border-box;
+}
+.kolom-rechts {
+ float: right;
+ width: 50%;
+ padding: 10px;
+ box-sizing: border-box;
+}
+.rij::after {
+ content: "";
+ display: block;
+ clear: both;
+}
