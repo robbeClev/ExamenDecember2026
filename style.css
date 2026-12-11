@@ -89,3 +89,7 @@ h3{
 #poster{
     width: 50%;
 }
+figcaption{
+    font-style: italic;
+    text-align: right;
+}
