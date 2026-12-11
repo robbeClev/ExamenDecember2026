@@ -36,7 +36,7 @@ body {
  background-position: top center;
 }
 h1 {
- background-color: #034694;
+ color: #034694;
  margin-top: 0;
  text-align: center;
  padding-top: 50px;
@@ -68,7 +68,7 @@ h1 {
     padding: 10px;
 }
 h3{
-    background-color: #034694;
+    color: #034694;
     font-family: serif;
 }
 .kolom-links {
