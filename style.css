@@ -1,9 +1,8 @@
 footer {
- clear: both; /* altijd onder floats */
- background-color: #F7DA5C;
+ clear: both; 
+ background-color: #000000;
  text-align: center;
  padding: 10px;
- margin-top: 20px;
 }
 .footer p {
  margin: 0;
